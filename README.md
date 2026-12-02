@@ -288,7 +288,7 @@ CTA button: “Start Free”
 
 ### Output:
 
-- Download cleaned file
+- Download the file after it is cleaned
 
 - Preview option before download
 
